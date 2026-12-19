@@ -9,3 +9,5 @@ frontend/dist/
 *.log
 backups/
 docs/
+.vercel
+.env*
